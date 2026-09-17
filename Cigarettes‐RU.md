@@ -26,7 +26,7 @@ cigarettes:
 * его нельзя использовать для другого предмета;
 * он не должен совпадать с идентификатором другого кастомного предмета плагина.
 
->Важно: идентификатор `winston` и отображаемое имя `Winston` — это разные вещи. Идентификатор используется плагином, а `name` отображается игроку.
+>**Важно:** идентификатор `winston` и отображаемое имя `Winston` — это разные вещи. Идентификатор используется плагином, а `name` отображается игроку.
 
 ## Основные настройки
 
@@ -201,10 +201,10 @@ models:
   default_custom_model_data: "winston"
 
   remaining_item_models:
-    100: "minecraft/soul_torch"
-    75: "minecraft/copper_torch"
-    50: "minecraft/torch"
-    25: "minecraft/redstone_torch"
+    100: "minecraft:soul_torch"
+    75: "minecraft:copper_torch"
+    50: "minecraft:torch"
+    25: "minecraft:redstone_torch"
 
   remaining_custom_model_data:
     100: "one"
@@ -705,7 +705,7 @@ cigarettes:
       - "fire_resistance, 30, 1"
 
     sounds:
-      ignite: "minecraft:item.flintandsteel.use, 2, 1.1"
-      extinguish: "minecraft:block.fire.extinguish, 2, 1.3"
-      puff: "minecraft:block.blastfurnace.fire_crackle, 2, 1.5"
+      ignite: "minecraft:block.copper_bulb.turn_on, 1, 1"
+      extinguish: "minecraft:block.fire.extinguish, 1, 1.3"
+      puff: "minecraft:entity.breeze.inhale, 1, 0.7"
 ```
