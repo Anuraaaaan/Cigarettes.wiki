@@ -355,7 +355,7 @@ burn:
 
 For example, if 60 seconds remain, a puff with a value of 10 will leave:
 
-`60 - 10 = 50 секунд`
+`60 - 10 = 50 seconds`
 
 ---
 
@@ -584,7 +584,7 @@ means:
 
 * effect: `regeneration`;
 * duration: `60` seconds;
-* level:: `0`.
+* level: `0`.
 
 >**Important:** Effect levels in the configuration start at 0. Therefore, 0 corresponds to Level I in Minecraft, while `0`. corresponds to Level II.
 
