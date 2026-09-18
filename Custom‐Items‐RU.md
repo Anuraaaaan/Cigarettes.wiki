@@ -21,7 +21,6 @@ custom_items:
 
 В данном примере `winston_butt` — идентификатор кастомного предмета.
 
-
 ## Идентификатор предмета
 
 Идентификатор используется плагином для определения конкретного кастомного предмета.
@@ -44,11 +43,6 @@ custom_items:
 ```
 
 Здесь `winston_butt` и `marlboro_butt` — два разных идентификатора.
-
-
-
-
-
 
 ## Основные настройки
 
@@ -279,7 +273,7 @@ consume_seconds: 1
 animation: EAT
 ```
 
-Доступные ванильные анимации: NONE, EAT, DRINK, BLOCK, BOW, SPEAR, CROSSBOW, SPYGLASS, TOOT_HORN, BRUSH, BUNDLE.
+Доступные ванильные анимации: _NONE, EAT, DRINK, BLOCK, BOW, SPEAR, CROSSBOW, SPYGLASS, TOOT_HORN, BRUSH, BUNDLE_.
 
 #### `sound`
 
