@@ -20,7 +20,7 @@
 
 Если вы хотите использовать предмет ItemsAdder в рецепте сигареты, вейпа или другого предмета, такой рецепт необходимо создавать средствами самого ItemsAdder.
 
-Подробнее это рассмотрено в разделе [Рецепты с предметами ItemsAdder](https://github.com/Anuraaaaan/Cigarettes/wiki/_new#%D1%80%D0%B5%D1%86%D0%B5%D0%BF%D1%82%D1%8B-%D1%81-%D0%BF%D1%80%D0%B5%D0%B4%D0%BC%D0%B5%D1%82%D0%B0%D0%BC%D0%B8-itemsadder).
+Подробнее это рассмотрено в разделе [Рецепты с предметами ItemsAdder](https://github.com/Anuraaaaan/Cigarettes/wiki/ItemsAdder%E2%80%90RU#%D1%80%D0%B5%D1%86%D0%B5%D0%BF%D1%82%D1%8B-%D1%81-%D0%BF%D1%80%D0%B5%D0%B4%D0%BC%D0%B5%D1%82%D0%B0%D0%BC%D0%B8-itemsadder).
 
 ## Использование ItemsAdder для ресурс-пака
 
