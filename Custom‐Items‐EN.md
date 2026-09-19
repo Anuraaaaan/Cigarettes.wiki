@@ -218,7 +218,7 @@ return_item: "paper"
 There are two ways to make an item usable:
 
 1. `use_on_right_click` — the item is used immediately when the player right-clicks.
-1. `consumable` — the item is used with an animation and sound, like a regular consumable item.
+2. `consumable` — the item is used with an animation and sound, like a regular consumable item.
 
 > **Important:** Use only one of these options. Do not specify `use_on_right_click` and `consumable` at the same time.
 
