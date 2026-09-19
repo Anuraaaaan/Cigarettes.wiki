@@ -13,6 +13,12 @@
 
 ---
 
+### `version`
+
+Указывает версию конфига. Пожалуйста, не меняйте значение. Данный параметр пока не используется.
+
+---
+
 ### `lang`
 
 Указывает, какой файл языка использовать.
@@ -284,56 +290,132 @@ conditions:
 
 Время задаётся в секундах:
 
+```yml
 withdrawal_delay:
   min_seconds: 10
   max_seconds: 25
+```
 
-Плагин случайно выбирает время между 10 и 25 секундами.
+Плагин случайно выбирает время между `10` и `25` секундами.
 
 Если случайное время выбирать не нужно, укажите одинаковые значения:
 
+```yml
 withdrawal_delay:
   min_seconds: 20
   max_seconds: 20
-
-В таком случае задержка всегда будет составлять 20 секунд.
-
-
-
-`withdrawal_delay` это время, через которое будет наступать ломка. Время рандомизируетя из диапазона `min_seconds` и `max_seconds`. Если вы хотите чтобы время было одним и тем же, без рандома, то укажите одинаковые значения в `min_seconds` и `max_seconds`.
-
-```yml
-nicotine_withdrawal:
-  1:
-    withdrawal_delay:
-      min_seconds: 10
-      max_seconds: 25
 ```
 
-`thoughts` список мыслей, которые рандомно выводятся игроку в ActionBar. Их можно окрасить в обычные цвета Minecraft или в HEX-цвета:
+В таком случае задержка всегда будет составлять `20` секунд.
+
+---
+
+#### `thoughts`
+
+`thoughts` — список сообщений, которые случайным образом отображаются игроку в ActionBar во время ломки.
 
 ```yml
-nicotine_withdrawal:
-  1:
-    thoughts:
-      - "Становится тяжело без сигареты"
-      - "&4Очень хочется курить"
-      - "&#95b4c5Мне нужна сигарета"
+thoughts:
+  - "Становится тяжело без сигареты"
+  - "&4Очень хочется курить"
+  - "&#95b4c5Мне нужна сигарета"
 ```
 
-`effects` список эффектов, которые накладываются на игрока при ломке.
+При каждом срабатывании плагин случайным образом выбирает одну из указанных мыслей.
+
+---
+
+#### `effects`
+
+`effects` содержит список эффектов Minecraft, которые накладываются на игрока при проявлении ломки.
 
 Формат: _название эффекта, длительность, уровень_.
 
+Например:
+
 ```yml
-nicotine_withdrawal:
-  1:
-    effects:
-      - "slowness, 10, 0"
+effects:
+  - "slowness, 10, 0"
+```
+
+Здесь:
+
+* `slowness` — эффект замедления;
+* `10` — длительность эффекта в секундах;
+* `0` — уровень эффекта.
+
+Можно указать несколько эффектов:
+
+```yml
+effects:
+  - "slowness, 10, 0"
+  - "weakness, 10, 0"
 ```
 
 > **Важно:** в конфигурации уровни эффектов начинаются с `0`. Поэтому ``0 соответствует I уровню в Minecraft, а 1 — II уровню.
 
+# Полный пример
 
+Ниже приведён пример основных настроек `config.yml`:
 
+```yml
+version: 1
 
+lang: ru
+
+igniters:
+  - flint_and_steel
+  - fire_charge
+  - lighter
+
+tolerance: 0.5
+
+database_update_minutes: 10
+
+nicotine_decay:
+  nicotine_amount: 1
+  nicotine_interval: 120
+
+  tolerance_amount: 1
+  tolerance_interval: 1800
+
+  addiction_amount: 1
+  addiction_interval: 7200
+
+nicotine_withdrawal:
+  1:
+    conditions:
+      min_addiction: 20
+      max_nicotine: 15
+
+    withdrawal_delay:
+      min_seconds: 90
+      max_seconds: 120
+
+    thoughts:
+      - "&#78a1b7Хочу покурить"
+      - "&#9adafcЧего-то не хватает..."
+      - "&#1a8bc7Надо бы покурить"
+
+    effects:
+      - "slowness, 10, 0"
+
+  2:
+    conditions:
+      min_addiction: 40
+      min_tolerance: 20
+      max_nicotine: 10
+
+    withdrawal_delay:
+      min_seconds: 70
+      max_seconds: 100
+
+    thoughts:
+      - "&#ffdc59Становится тяжело без сигареты"
+      - "&#ffdc59Очень хочется курить"
+      - "&#ffdc59Мне нужна сигарета"
+
+    effects:
+      - "slowness, 15, 1"
+      - "weakness, 10, 1"
+```
