@@ -20,7 +20,7 @@ There is one important limitation: ItemsAdder items cannot be directly specified
 
 If you want to use an ItemsAdder item in a recipe for a cigarette, vape, or another item, the recipe must be created using ItemsAdder itself.
 
-This is covered in more detail in the [Recipes with ItemsAdder Items](https://github.com/Anuraaaaan/Cigarettes/wiki/_new#%D1%80%D0%B5%D1%86%D0%B5%D0%BF%D1%82%D1%8B-%D1%81-%D0%BF%D1%80%D0%B5%D0%B4%D0%BC%D0%B5%D1%82%D0%B0%D0%BC%D0%B8-itemsadder) section.
+This is covered in more detail in the [Recipes with ItemsAdder Items](https://github.com/Anuraaaaan/Cigarettes/wiki/ItemsAdder%E2%80%90EN#recipes-with-itemsadder-items) section.
 
 ## Using ItemsAdder for a Resource Pack
 
