@@ -536,12 +536,12 @@ For example:
 
 ```yml
 particles:
-  - "CAMPFIRE_COSY_SMOKE, 0.5, -0.25, 10, 0, 0, 0, 0.
+  - "CAMPFIRE_COSY_SMOKE, 0.5, -0.25, 10, 0, 0, 0, 0.1"
 ```
 
 **`DUST`**
 
-For `DUST` , the color and size are also specified: _particle, forward offset, height, count, offsetX, offsetY, offsetZ, speed, R, G, B, size_.
+For `DUST`, the color and size are also specified: _particle, forward offset, height, count, offsetX, offsetY, offsetZ, speed, R, G, B, size_.
 
 For example:
 
@@ -559,7 +559,7 @@ where:
 
 >**Note:** The height is specified relative to the player's eye level. You can determine the eye-level position using `F3 + B`.
 
-## Эффекты
+## Effects
 
 ### `effects`
 
@@ -571,7 +571,7 @@ effects:
   - "fire_resistance, 30, 1"
 ```
 
-Format:: _effect name, duration, level._.
+Format: _effect name, duration, level._.
 
 For example:
 
@@ -586,7 +586,7 @@ means:
 * duration: `60` seconds;
 * level: `0`.
 
->**Important:** Effect levels in the configuration start at 0. Therefore, `0` corresponds to Level I in Minecraft, while `1`. corresponds to Level II.
+>**Important:** Effect levels in the configuration start at 0. Therefore, `0` corresponds to Level I in Minecraft, while `1` corresponds to Level II.
 
 ## Sounds
 
