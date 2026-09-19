@@ -586,7 +586,7 @@ means:
 * duration: `60` seconds;
 * level: `0`.
 
->**Important:** Effect levels in the configuration start at 0. Therefore, 0 corresponds to Level I in Minecraft, while `0`. corresponds to Level II.
+>**Important:** Effect levels in the configuration start at 0. Therefore, `0` corresponds to Level I in Minecraft, while `1`. corresponds to Level II.
 
 ## Sounds
 
