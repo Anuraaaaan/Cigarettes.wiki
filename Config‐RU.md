@@ -387,16 +387,13 @@ nicotine_withdrawal:
     conditions:
       min_addiction: 20
       max_nicotine: 15
-
     withdrawal_delay:
       min_seconds: 90
       max_seconds: 120
-
     thoughts:
       - "&#78a1b7Хочу покурить"
       - "&#9adafcЧего-то не хватает..."
       - "&#1a8bc7Надо бы покурить"
-
     effects:
       - "slowness, 10, 0"
 
@@ -405,16 +402,13 @@ nicotine_withdrawal:
       min_addiction: 40
       min_tolerance: 20
       max_nicotine: 10
-
     withdrawal_delay:
       min_seconds: 70
       max_seconds: 100
-
     thoughts:
       - "&#ffdc59Становится тяжело без сигареты"
       - "&#ffdc59Очень хочется курить"
       - "&#ffdc59Мне нужна сигарета"
-
     effects:
       - "slowness, 15, 1"
       - "weakness, 10, 1"
