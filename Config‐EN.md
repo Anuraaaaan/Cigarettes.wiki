@@ -361,7 +361,7 @@ Below is an example of the main `config.yml` settings:
 ```yml
 version: 1
 
-lang: ru
+lang: en
 
 igniters:
   - flint_and_steel
