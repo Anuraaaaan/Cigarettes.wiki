@@ -1,3 +1,5 @@
+[[English|Recipes‐EN]]
+
 # Конфигурация рецептов
 
 Конфигурация рецептов находится в папке `plugins/Cigarettes/recipes`.
