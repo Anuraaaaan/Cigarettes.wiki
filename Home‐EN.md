@@ -16,7 +16,7 @@ ItemsAdder is also supported, but it is completely optional. ItemsAdder items ca
 * to refill vape puffs;
 * to light cigarettes.
 
-ItemsAdder items cannot be used directly in the plugin's recipes. However, there is a workaround described in the **Recipes** section.
+ItemsAdder items cannot be used directly in the plugin's recipes. However, there is a workaround described in the [ItemsAdder Integration](https://github.com/Anuraaaaan/Cigarettes/wiki/ItemsAdder%E2%80%90EN) section.
 
 **Nicotine Addiction System**
 
@@ -38,8 +38,6 @@ When withdrawal occurs, the plugin can:
 
 * display a random message from a predefined list in the ActionBar;
 * apply specified potion effects.
-
-For more information about configuring nicotine, addiction, and withdrawal, see the corresponding sections of the wiki.
 
 **Configuration**
 
