@@ -1,3 +1,5 @@
+[[Русский|Recipes‐RU]]
+
 # Recipe Configuration
 
 Recipe configuration files are located in the `plugins/Cigarettes/recipes` folder.
