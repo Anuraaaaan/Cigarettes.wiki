@@ -1,3 +1,5 @@
+[[Русский|Cigarettes‐RU]]
+
 # Cigarette/Vape Configuration
 
 Cigarette and vape configuration files are located in the `plugins/Cigarettes/cigarettes` folder.
