@@ -1,3 +1,5 @@
+[[English|Custom‐Items‐EN]]
+
 # Конфигурация кастомных предметов
 
 Конфигурация кастомных предметов находится в папке `plugins/Cigarettes/custom_items`.
