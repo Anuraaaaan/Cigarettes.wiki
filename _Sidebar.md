@@ -5,7 +5,7 @@
 - [[Конфигурация|Config‐RU]]
 - [[Рецепты|Recipes‐RU]]
 - [[Интеграция с ItemsAdder|ItemsAdder‐RU]]
-# Английский
+# English
 - [[EN|Home‐EN]]
 - [[Cigarettes|Cigarettes‐EN]]
 - [[Custom Items|Custom‐Items‐EN]]
