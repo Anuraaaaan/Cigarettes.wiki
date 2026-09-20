@@ -1,3 +1,5 @@
+[[English|Config‐EN]]
+
 # Конфигурация
 
 Файл `config.yml` содержит основные настройки плагина Cigarettes.
