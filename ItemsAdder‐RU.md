@@ -1,3 +1,5 @@
+[[English|ItemsAdder‐EN]]
+
 # Интеграция с ItemsAdder
 
 Плагин Cigarettes поддерживает предметы из ItemsAdder в качестве дополнительного источника предметов.
