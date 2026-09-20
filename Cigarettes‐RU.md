@@ -1,3 +1,5 @@
+[[English|Cigarettes‐EN]]
+
 # Конфигурация сигарет/вейпов
 
 Конфигурация сигарет и вейпов находится в папке `plugins/Cigarettes/cigarettes`.
