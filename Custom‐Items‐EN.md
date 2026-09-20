@@ -1,3 +1,5 @@
+[[Русский|Custom‐Items‐RU]]
+
 # Custom Item Configuration
 
 Custom item configuration files are located in the `plugins/Cigarettes/custom_items` folder.
