@@ -1,3 +1,5 @@
+[[Русский|Config‐RU]]
+
 # Configuration
 
 The `config.yml` file contains the main settings of the Cigarettes plugin.
