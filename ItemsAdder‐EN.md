@@ -1,3 +1,5 @@
+[[Русский|ItemsAdder‐RU]]
+
 # ItemsAdder Integration
 
 The Cigarettes plugin supports ItemsAdder items as an additional source of items.
