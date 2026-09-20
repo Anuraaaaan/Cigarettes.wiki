@@ -1,3 +1,5 @@
+[[Русский|Home‐RU]]
+
 **The plugin adds the ability to create cigarettes and vapes, as well as a nicotine addiction system that tracks the player's nicotine level, tolerance, and addiction.**
 
 ### **Why this plugin?**
