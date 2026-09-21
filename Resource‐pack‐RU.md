@@ -40,7 +40,7 @@ assets/
 
 Например, модель: `classic_cigarette.json`
 
-Для неё можно создать соответствующий item_model:
+Для неё можно создать соответствующий `item_model`:
 
 ```
 assets/cigarettes/items/classic_cigarette.json
@@ -102,9 +102,9 @@ Minecraft будет использовать указанную модель п
 
 Для удобства настройки можно временно повернуть руку на 90 градусов. Это помогает проще определить положение модели.
 
-Примечание: полностью повторить положение руки козьего рога в Blockbench у меня не вышло. То есть повернуть её также поближе ко рту, как это при анимации козьего рога. Поэтому положение модели придётся подобрать самостоятельно.
+> **Примечание:** полностью повторить положение руки козьего рога в Blockbench у меня не вышло. То есть повернуть её также поближе ко рту, как это при анимации козьего рога. Поэтому положение модели придётся подобрать самостоятельно.
 
-Так выглядят classic_cigarette_1 и use_classic_cigarette_1 в Blockbench:
+Так выглядят `classic_cigarette_1` и `use_classic_cigarette_1` в Blockbench:
 
 ![classic_cigarette_1 и use_classic_cigarette_1 в Blockbench](https://github.com/user-attachments/assets/88056824-5565-4b6e-85e3-2e75625cbb12)
 
@@ -145,7 +145,8 @@ Minecraft будет использовать указанную модель п
 
 В результате:
 
-когда предмет не используется, отображается `classic_cigarette_1`. Когда предмет используется, отображается: `use_classic_cigarette_1`.
+* когда предмет не используется, отображается `classic_cigarette_1`;
+* когда предмет используется, отображается: `use_classic_cigarette_1`.
 
 Таким образом, при использовании сигареты её положение можно сделать похожим на положение козьего рога.
 
@@ -156,10 +157,10 @@ Cigarettes также позволяет менять модель предме�
 
 Например, у сигареты может быть несколько моделей:
 
-* 100% = classic_cigarette_1
-* 75%  = classic_cigarette_2
-* 50%  = classic_cigarette_3
-* 25%  = classic_cigarette_4
+* 100% = `classic_cigarette_1`
+* 75% = `classic_cigarette_2`
+* 50% = `classic_cigarette_3`
+* 25% = `classic_cigarette_4`
 
 Для этого Cigarettes использует `custom_model_data`.
 
@@ -234,20 +235,20 @@ Cigarettes также позволяет менять модель предме�
 
 Здесь сначала проверяется `custom_model_data`.
 
-Например `one` использует первую пару моделей: `classic_cigarette_1` и `use_classic_cigarette_1`, а: `two` использует вторую: classic_cigarette_2 и use_classic_cigarette_2.
+Например `one` использует первую пару моделей: `classic_cigarette_1` и `use_classic_cigarette_1`, а: `two` использует вторую: `classic_cigarette_2` и `use_classic_cigarette_2`.
 
-После выбора нужной пары моделей дополнительно проверяется minecraft:using_item.
+После выбора нужной пары моделей дополнительно проверяется `minecraft:using_item`.
 
 Получается следующая логика:
 
 ```
 custom_model_data
         │
-        ├── one ──► using_item?
+        ├── one ──► используется?
         │             ├── да  → use_classic_cigarette_1
         │             └── нет → classic_cigarette_1
         │
-        └── two ──► using_item?
+        └── two ──► используется?
                       ├── да  → use_classic_cigarette_2
                       └── нет → classic_cigarette_2
 ```
@@ -266,7 +267,7 @@ models:
   default_item_model: "cigarettes:classic_cigarette"
 ```
 
-Теперь Cigarettes будет использовать этот item_model для сигареты/вейпа. Для кастомного предмета укажите в `item_model`.
+Теперь Cigarettes будет использовать этот `item_model` для сигареты/вейпа. Для кастомного предмета укажите в `item_model`.
 
 Также изменяемости сигареты/вейпа с процентом остатка, можно связать проценты с соответствующими значениями `custom_model_data`:
 
