@@ -1,3 +1,5 @@
+[[Русский|Resource‐pack‐RU]]
+
 # Creating a Resource Pack
 
 Cigarettes allows you to use custom models and textures for cigarettes, vapes, and other custom items.
