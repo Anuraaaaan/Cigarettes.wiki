@@ -106,7 +106,7 @@ Minecraft будет использовать указанную модель п
 
 Так выглядят classic_cigarette_1 и use_classic_cigarette_1 в Blockbench:
 
-<img width="2732" height="1536" alt="classic_cigarette" src="https://github.com/user-attachments/assets/88056824-5565-4b6e-85e3-2e75625cbb12" />
+![classic_cigarette_1 и use_classic_cigarette_1 в Blockbench](https://github.com/user-attachments/assets/88056824-5565-4b6e-85e3-2e75625cbb12)
 
 
 
