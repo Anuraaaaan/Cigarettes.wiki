@@ -5,6 +5,7 @@
 - [[Конфигурация|Config‐RU]]
 - [[Рецепты|Recipes‐RU]]
 - [[Интеграция с ItemsAdder|ItemsAdder‐RU]]
+- [[Создание ресурс-пака|Resource‐pack‐RU]]
 # English
 - [[EN|Home‐EN]]
 - [[Cigarettes|Cigarettes‐EN]]
@@ -12,3 +13,4 @@
 - [[Config|Config‐EN]]
 - [[Recipes|Recipes‐EN]]
 - [[ItemsAdder Integration|ItemsAdder‐EN]]
+- [[Creating a Resource Pack|Resource‐pack‐EN]]
